@@ -1,5 +1,7 @@
 # Firenze Rafting — персональные письма туроператорам (черновик, НЕ отправлено)
 
+**Статус (2026-12-07):** №1–6 отправлены с raftingtoscana@gmail.com (в их подписи сайт ушёл ссылкой google.com/url — баг коннектора). №7–50 НЕ отправлены. В подписи оставшихся писем сайт убран.
+
 ---
 
 ## 1. Primatour (Roma, IT)
@@ -31,7 +33,7 @@ Posso inviarvi la scheda con programmi e tariffe nette?
 Un saluto,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
 
 ---
@@ -65,7 +67,7 @@ Posso inviarvi la scheda con programmi e tariffe nette?
 Un saluto,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
 
 ---
@@ -99,7 +101,7 @@ Posso inviarvi la scheda con programmi e tariffe nette?
 Un saluto,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
 
 ---
@@ -133,7 +135,7 @@ Posso inviarvi la scheda con programmi e tariffe nette?
 Un saluto,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
 
 ---
@@ -167,7 +169,7 @@ Posso inviarvi la scheda con programmi e tariffe nette?
 Un saluto,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
 
 ---
@@ -201,7 +203,7 @@ Posso inviarvi la scheda con programmi e tariffe nette?
 Un saluto,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
 
 ---
@@ -235,7 +237,7 @@ Posso inviarvi la scheda con programmi e tariffe nette?
 Un saluto,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
 
 ---
@@ -269,7 +271,7 @@ Posso inviarvi la scheda con programmi e tariffe nette?
 Un saluto,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
 
 ---
@@ -303,7 +305,7 @@ Posso inviarvi la scheda con programmi e tariffe nette?
 Un saluto,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
 
 ---
@@ -337,7 +339,7 @@ Posso inviarvi la scheda con programmi e tariffe nette?
 Un saluto,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
 
 ---
@@ -371,7 +373,7 @@ Posso inviarvi la scheda con programmi e tariffe nette?
 Un saluto,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
 
 ---
@@ -405,7 +407,7 @@ Posso inviarvi la scheda con programmi e tariffe nette?
 Un saluto,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
 
 ---
@@ -439,7 +441,7 @@ Posso inviarvi la scheda con programmi e tariffe nette?
 Un saluto,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
 
 ---
@@ -473,7 +475,7 @@ Posso inviarvi la scheda con programmi e tariffe nette?
 Un saluto,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
 
 ---
@@ -507,7 +509,7 @@ Posso inviarvi la scheda con programmi e tariffe nette?
 Un saluto,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
 
 ---
@@ -541,7 +543,7 @@ Posso inviarvi la scheda con programmi e tariffe nette?
 Un saluto,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
 
 ---
@@ -575,7 +577,7 @@ Posso inviarvi la scheda con programmi e tariffe nette?
 Un saluto,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
 
 ---
@@ -609,7 +611,7 @@ Shall I send you our programme sheet with net rates?
 Best regards,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
 
 ---
@@ -643,7 +645,7 @@ Shall I send you our programme sheet with net rates?
 Best regards,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
 
 ---
@@ -677,7 +679,7 @@ Shall I send you our programme sheet with net rates?
 Best regards,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
 
 ---
@@ -711,7 +713,7 @@ Shall I send you our programme sheet with net rates?
 Best regards,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
 
 ---
@@ -745,7 +747,7 @@ Shall I send you our programme sheet with net rates?
 Best regards,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
 
 ---
@@ -779,7 +781,7 @@ Shall I send you our programme sheet with net rates?
 Best regards,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
 
 ---
@@ -813,7 +815,7 @@ Shall I send you our programme sheet with net rates?
 Best regards,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
 
 ---
@@ -847,7 +849,7 @@ Shall I send you our programme sheet with net rates?
 Best regards,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
 
 ---
@@ -881,7 +883,7 @@ Shall I send you our programme sheet with net rates?
 Best regards,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
 
 ---
@@ -915,7 +917,7 @@ Shall I send you our programme sheet with net rates?
 Best regards,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
 
 ---
@@ -949,7 +951,7 @@ Shall I send you our programme sheet with net rates?
 Best regards,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
 
 ---
@@ -983,7 +985,7 @@ Shall I send you our programme sheet with net rates?
 Best regards,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
 
 ---
@@ -1017,7 +1019,7 @@ Shall I send you our programme sheet with net rates?
 Best regards,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
 
 ---
@@ -1051,7 +1053,7 @@ Shall I send you our programme sheet with net rates?
 Best regards,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
 
 ---
@@ -1085,7 +1087,7 @@ Shall I send you our programme sheet with net rates?
 Best regards,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
 
 ---
@@ -1119,7 +1121,7 @@ Shall I send you our programme sheet with net rates?
 Best regards,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
 
 ---
@@ -1153,7 +1155,7 @@ Shall I send you our programme sheet with net rates?
 Best regards,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
 
 ---
@@ -1187,7 +1189,7 @@ Shall I send you our programme sheet with net rates?
 Best regards,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
 
 ---
@@ -1221,7 +1223,7 @@ Shall I send you our programme sheet with net rates?
 Best regards,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
 
 ---
@@ -1255,7 +1257,7 @@ Shall I send you our programme sheet with net rates?
 Best regards,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
 
 ---
@@ -1289,7 +1291,7 @@ Shall I send you our programme sheet with net rates?
 Best regards,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
 
 ---
@@ -1323,7 +1325,7 @@ Shall I send you our programme sheet with net rates?
 Best regards,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
 
 ---
@@ -1357,7 +1359,7 @@ Shall I send you our programme sheet with net rates?
 Best regards,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
 
 ---
@@ -1391,7 +1393,7 @@ Shall I send you our programme sheet with net rates?
 Best regards,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
 
 ---
@@ -1425,7 +1427,7 @@ Shall I send you our programme sheet with net rates?
 Best regards,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
 
 ---
@@ -1459,7 +1461,7 @@ Shall I send you our programme sheet with net rates?
 Best regards,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
 
 ---
@@ -1493,7 +1495,7 @@ Shall I send you our programme sheet with net rates?
 Best regards,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
 
 ---
@@ -1527,7 +1529,7 @@ Shall I send you our programme sheet with net rates?
 Best regards,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
 
 ---
@@ -1561,7 +1563,7 @@ Shall I send you our programme sheet with net rates?
 Best regards,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
 
 ---
@@ -1595,7 +1597,7 @@ Shall I send you our programme sheet with net rates?
 Best regards,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
 
 ---
@@ -1629,7 +1631,7 @@ Shall I send you our programme sheet with net rates?
 Best regards,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
 
 ---
@@ -1663,7 +1665,7 @@ Shall I send you our programme sheet with net rates?
 Best regards,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
 
 ---
@@ -1697,5 +1699,5 @@ Shall I send you our programme sheet with net rates?
 Best regards,
 Varvara
 FIRENZE RAFTING TOSCANA
-www.firenzerafting.it · info@firenzerafting.it · +39 349 092 1540
+info@firenzerafting.it · +39 349 092 1540
 ```
