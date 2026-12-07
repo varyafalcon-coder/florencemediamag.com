@@ -1,4 +1,6 @@
-# Firenze Rafting — вторая волна: письма 48 туроператорам (ЧЕРНОВИК, НЕ ОТПРАВЛЕНО)
+# Firenze Rafting — вторая волна: письма 48 туроператорам
+
+**Статус (2026-12-07):** отправлены все 48 с raftingtoscana@gmail.com, подпись Gmail «Varvara» (чистая ссылка www.raftingintoscana.com). Перед отправкой проверено: ранее ни с одним из 48 доменов переписки не было. Повторно не писать.
 
 Отправка с raftingtoscana@gmail.com, includeSignature=true (подпись Gmail «Varvara» добавится сама; в тексте ручной подписи нет).
 
