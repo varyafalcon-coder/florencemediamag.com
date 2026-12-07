@@ -1,4 +1,4 @@
-# Firenze Rafting — вторая волна туроператоров (кандидаты, НИЧЕГО НЕ ОТПРАВЛЕНО)
+# Firenze Rafting — вторая волна туроператоров (48 кандидатов, НИЧЕГО НЕ ОТПРАВЛЕНО; письма — second_batch_letters.md)
 
 Собрано 2026-12-07. Email взяты со страниц сайтов самих компаний (главная / контакты / импрессум).
 Не пересекается с первыми 50 и с блок-листом (Flor Tour Operator, Didatour).
@@ -42,6 +42,17 @@
 | 35 | EVR Reisen | DE | info@evr-klassenfahrt.de | Klassenfahrt Florenz |
 | 36 | alpetour | DE | info@alpetour.de | классные поездки Тоскана + Гарда |
 | 37 | Klassenfahrten24 | DE | info@klassenfahrten24.net | Klassenfahrt Toskana (Версилия) |
+| 38 | Benns | DK | group@benns.dk | студиепоездки (группа KILROY) |
+| 39 | TravelMaker | NO | skoletur@travelmaker.no | школьные поездки, есть Гарда/Верона |
+| 40 | Travelmate | NO | post@travelmate.no | студиепоездки и группы |
+| 41 | Voyages Emile Weber | LU | info@ew.lu | групповые и школьные поездки, Тоскана в каталоге |
+| 42 | Cooltours | AT | office@cooltours.at | школьные проектные поездки |
+| 43 | Klühspies Klassenfahrten | DE | info@kluehspies.com | Klassenfahrt Gardasee (с рафтингом) |
+| 44 | Freizeit-aktiv | DE | info@freizeit-aktiv.de | Klassenfahrt Gardasee (с рафтингом) |
+| 45 | Klassenfahrten-Welt | DE | info@klassenfahrten-welt.de | Klassenfahrten Italien (Toskana, Gardasee) |
+| 46 | Desti-Nations | FR | contact@desti-nations.com | voyages scolaires, Florence |
+| 47 | EVAL Voyages | FR | contact@eval-voyages.com | voyage scolaire Florence & Venise |
+| 48 | SILC | FR | voyages.scolaires@silc.fr | voyages scolaires en Italie |
 
 ## Без email на сайте (только форма / сайт не прочитался)
-Travelbound (UK), Edwin Doran (UK), Euro Study Tours (UK), Venture Abroad (UK), Club Europe (UK), Activ4 (UK), Peer Gynt Tours (NO), TravelMaker (NO), Scooltrips (NL).
+Travelbound (UK), Edwin Doran (UK), Euro Study Tours (UK), Venture Abroad (UK), Club Europe (UK), Activ4 (UK, только офис в Дубае), Peer Gynt Tours (NO), Scooltrips (NL), Ligue de l'enseignement (FR), Italtours (CH), CCE Voyages (FR).
