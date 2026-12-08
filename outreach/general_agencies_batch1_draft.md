@@ -21,7 +21,7 @@ In addition to our Florence location, we operate in the Mugello and Bagni di Luc
 
 From a commercial perspective, we work with net rates, allowing partners to apply their own markup depending on their distribution model.
 
-If this aligns with your current product mix, I'd be glad to share more details (timings, capacity, pricing, logistics) and to understand your requirements for onboarding a new activity.
+If this aligns with your current product mix, I'd be glad to send you our catalogue with all the details.
 
 Kind regards,
 (подпись Gmail «Varvara»)
@@ -44,7 +44,7 @@ Oltre alla sede di Firenze, operiamo nel Mugello e nella zona di Bagni di Lucca,
 
 Dal punto di vista commerciale lavoriamo con tariffe nette, così i partner possono applicare il proprio ricarico in base al loro modello di distribuzione.
 
-Se la proposta è in linea con la vostra offerta, sarò felice di inviarvi maggiori dettagli (orari, capienza, prezzi, logistica) e di conoscere i vostri requisiti per inserire una nuova attività.
+Se la proposta è in linea con la vostra offerta, sarò felice di inviarvi il nostro catalogo con tutti i dettagli.
 
 Cordiali saluti,
 (firma Gmail «Varvara»)
