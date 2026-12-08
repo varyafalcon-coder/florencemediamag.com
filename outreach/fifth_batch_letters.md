@@ -317,7 +317,7 @@ What you get:
 - net rates for tour operators, so you add your own margin
 - flexible times for groups and one contact person for everything
 
-Besides school groups, we also work with your other clients: hen and stag parties, corporate team building, and regular tourist trips for families and adult groups. For example, rafting under Ponte Vecchio with an aperitivo on the river is an easy half-day highlight in any Florence itinerary. Net rates for tour operators apply to these groups too.
+Besides school trips, we also organise hen and stag parties, team building and regular tourist trips.
 
 Demand is growing: we already have 5 weekends booked for 2027.
 
@@ -348,7 +348,7 @@ What you get:
 - net rates for tour operators, so you add your own margin
 - flexible times for groups and one contact person for everything
 
-Besides school groups, we also work with your other clients: hen and stag parties, corporate team building, and regular tourist trips for families and adult groups. For example, rafting under Ponte Vecchio with an aperitivo on the river is an easy half-day highlight in any Florence itinerary. Net rates for tour operators apply to these groups too.
+Besides school trips, we also organise hen and stag parties, team building and regular tourist trips.
 
 Demand is growing: we already have 5 weekends booked for 2027.
 
@@ -379,7 +379,7 @@ What you get:
 - net rates for tour operators, so you add your own margin
 - flexible times for groups and one contact person for everything
 
-Besides school groups, we also work with your other clients: hen and stag parties, corporate team building, and regular tourist trips for families and adult groups. For example, rafting under Ponte Vecchio with an aperitivo on the river is an easy half-day highlight in any Florence itinerary. Net rates for tour operators apply to these groups too.
+Besides school trips, we also organise hen and stag parties, team building and regular tourist trips.
 
 Demand is growing: we already have 5 weekends booked for 2027.
 
@@ -410,7 +410,7 @@ What you get:
 - net rates for tour operators, so you add your own margin
 - flexible times for groups and one contact person for everything
 
-Besides school groups, we also work with your other clients: hen and stag parties, corporate team building, and regular tourist trips for families and adult groups. For example, rafting under Ponte Vecchio with an aperitivo on the river is an easy half-day highlight in any Florence itinerary. Net rates for tour operators apply to these groups too.
+Besides school trips, we also organise hen and stag parties, team building and regular tourist trips.
 
 Demand is growing: we already have 5 weekends booked for 2027.
 
@@ -441,7 +441,7 @@ What you get:
 - net rates for tour operators, so you add your own margin
 - flexible times for groups and one contact person for everything
 
-Besides school groups, we also work with your other clients: hen and stag parties, corporate team building, and regular tourist trips for families and adult groups. For example, rafting under Ponte Vecchio with an aperitivo on the river is an easy half-day highlight in any Florence itinerary. Net rates for tour operators apply to these groups too.
+Besides school trips, we also organise hen and stag parties, team building and regular tourist trips.
 
 Demand is growing: we already have 5 weekends booked for 2027.
 
@@ -472,7 +472,7 @@ What you get:
 - net rates for tour operators, so you add your own margin
 - flexible times for groups and one contact person for everything
 
-Besides school groups, we also work with your other clients: hen and stag parties, corporate team building, and regular tourist trips for families and adult groups. For example, rafting under Ponte Vecchio with an aperitivo on the river is an easy half-day highlight in any Florence itinerary. Net rates for tour operators apply to these groups too.
+Besides school trips, we also organise hen and stag parties, team building and regular tourist trips.
 
 Demand is growing: we already have 5 weekends booked for 2027.
 
@@ -503,7 +503,7 @@ What you get:
 - net rates for tour operators, so you add your own margin
 - flexible times for groups and one contact person for everything
 
-Besides school groups, we also work with your other clients: hen and stag parties, corporate team building, and regular tourist trips for families and adult groups. For example, rafting under Ponte Vecchio with an aperitivo on the river is an easy half-day highlight in any Florence itinerary. Net rates for tour operators apply to these groups too.
+Besides school trips, we also organise hen and stag parties, team building and regular tourist trips.
 
 Demand is growing: we already have 5 weekends booked for 2027.
 
@@ -534,7 +534,7 @@ What you get:
 - net rates for tour operators, so you add your own margin
 - flexible times for groups and one contact person for everything
 
-Besides school groups, we also work with your other clients: hen and stag parties, corporate team building, and regular tourist trips for families and adult groups. For example, rafting under Ponte Vecchio with an aperitivo on the river is an easy half-day highlight in any Florence itinerary. Net rates for tour operators apply to these groups too.
+Besides school trips, we also organise hen and stag parties, team building and regular tourist trips.
 
 Demand is growing: we already have 5 weekends booked for 2027.
 
@@ -565,7 +565,7 @@ What you get:
 - net rates for tour operators, so you add your own margin
 - flexible times for groups and one contact person for everything
 
-Besides school groups, we also work with your other clients: hen and stag parties, corporate team building, and regular tourist trips for families and adult groups. For example, rafting under Ponte Vecchio with an aperitivo on the river is an easy half-day highlight in any Florence itinerary. Net rates for tour operators apply to these groups too.
+Besides school trips, we also organise hen and stag parties, team building and regular tourist trips.
 
 Demand is growing: we already have 5 weekends booked for 2027.
 
@@ -596,7 +596,7 @@ What you get:
 - net rates for tour operators, so you add your own margin
 - flexible times for groups and one contact person for everything
 
-Besides school groups, we also work with your other clients: hen and stag parties, corporate team building, and regular tourist trips for families and adult groups. For example, rafting under Ponte Vecchio with an aperitivo on the river is an easy half-day highlight in any Florence itinerary. Net rates for tour operators apply to these groups too.
+Besides school trips, we also organise hen and stag parties, team building and regular tourist trips.
 
 Demand is growing: we already have 5 weekends booked for 2027.
 
@@ -627,7 +627,7 @@ What you get:
 - net rates for tour operators, so you add your own margin
 - flexible times for groups and one contact person for everything
 
-Besides school groups, we also work with your other clients: hen and stag parties, corporate team building, and regular tourist trips for families and adult groups. For example, rafting under Ponte Vecchio with an aperitivo on the river is an easy half-day highlight in any Florence itinerary. Net rates for tour operators apply to these groups too.
+Besides school trips, we also organise hen and stag parties, team building and regular tourist trips.
 
 Demand is growing: we already have 5 weekends booked for 2027.
 
@@ -658,7 +658,7 @@ What you get:
 - net rates for tour operators, so you add your own margin
 - flexible times for groups and one contact person for everything
 
-Besides school groups, we also work with your other clients: hen and stag parties, corporate team building, and regular tourist trips for families and adult groups. For example, rafting under Ponte Vecchio with an aperitivo on the river is an easy half-day highlight in any Florence itinerary. Net rates for tour operators apply to these groups too.
+Besides school trips, we also organise hen and stag parties, team building and regular tourist trips.
 
 Demand is growing: we already have 5 weekends booked for 2027.
 
@@ -689,7 +689,7 @@ What you get:
 - net rates for tour operators, so you add your own margin
 - flexible times for groups and one contact person for everything
 
-Besides school groups, we also work with your other clients: hen and stag parties, corporate team building, and regular tourist trips for families and adult groups. For example, rafting under Ponte Vecchio with an aperitivo on the river is an easy half-day highlight in any Florence itinerary. Net rates for tour operators apply to these groups too.
+Besides school trips, we also organise hen and stag parties, team building and regular tourist trips.
 
 Demand is growing: we already have 5 weekends booked for 2027.
 
@@ -720,7 +720,7 @@ What you get:
 - net rates for tour operators, so you add your own margin
 - flexible times for groups and one contact person for everything
 
-Besides school groups, we also work with your other clients: hen and stag parties, corporate team building, and regular tourist trips for families and adult groups. For example, rafting under Ponte Vecchio with an aperitivo on the river is an easy half-day highlight in any Florence itinerary. Net rates for tour operators apply to these groups too.
+Besides school trips, we also organise hen and stag parties, team building and regular tourist trips.
 
 Demand is growing: we already have 5 weekends booked for 2027.
 
@@ -751,7 +751,7 @@ What you get:
 - net rates for tour operators, so you add your own margin
 - flexible times for groups and one contact person for everything
 
-Besides school groups, we also work with your other clients: hen and stag parties, corporate team building, and regular tourist trips for families and adult groups. For example, rafting under Ponte Vecchio with an aperitivo on the river is an easy half-day highlight in any Florence itinerary. Net rates for tour operators apply to these groups too.
+Besides school trips, we also organise hen and stag parties, team building and regular tourist trips.
 
 Demand is growing: we already have 5 weekends booked for 2027.
 
@@ -782,7 +782,7 @@ What you get:
 - net rates for tour operators, so you add your own margin
 - flexible times for groups and one contact person for everything
 
-Besides school groups, we also work with your other clients: hen and stag parties, corporate team building, and regular tourist trips for families and adult groups. For example, rafting under Ponte Vecchio with an aperitivo on the river is an easy half-day highlight in any Florence itinerary. Net rates for tour operators apply to these groups too.
+Besides school trips, we also organise hen and stag parties, team building and regular tourist trips.
 
 Demand is growing: we already have 5 weekends booked for 2027.
 
@@ -813,7 +813,7 @@ What you get:
 - net rates for tour operators, so you add your own margin
 - flexible times for groups and one contact person for everything
 
-Besides school groups, we also work with your other clients: hen and stag parties, corporate team building, and regular tourist trips for families and adult groups. For example, rafting under Ponte Vecchio with an aperitivo on the river is an easy half-day highlight in any Florence itinerary. Net rates for tour operators apply to these groups too.
+Besides school trips, we also organise hen and stag parties, team building and regular tourist trips.
 
 Demand is growing: we already have 5 weekends booked for 2027.
 
@@ -844,7 +844,7 @@ What you get:
 - net rates for tour operators, so you add your own margin
 - flexible times for groups and one contact person for everything
 
-Besides school groups, we also work with your other clients: hen and stag parties, corporate team building, and regular tourist trips for families and adult groups. For example, rafting under Ponte Vecchio with an aperitivo on the river is an easy half-day highlight in any Florence itinerary. Net rates for tour operators apply to these groups too.
+Besides school trips, we also organise hen and stag parties, team building and regular tourist trips.
 
 Demand is growing: we already have 5 weekends booked for 2027.
 
