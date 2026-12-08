@@ -1,6 +1,6 @@
 # Firenze Rafting — пятая волна: 27 туроператоров вне Италии (ЧЕРНОВИК, не отправлено)
 
-Все адреса найдены через веб-поиск. Проверено, что раньше мы им не писали. Сомнительные адреса убраны: Dečiji turizam, Klara Travel, Grand Tours. Отправка с raftingtoscana@gmail.com, includeSignature=true (подпись «Varvara»).
+Все адреса найдены через веб-поиск. Проверено, что раньше мы им не писали. Сомнительные адреса убраны: Dečiji turizam, Klara Travel, Grand Tours. Абзац про логистику убран по просьбе пользователя. Отправка с raftingtoscana@gmail.com, includeSignature=true (подпись «Varvara»).
 
 **П** — профильный школьный оператор, письмо стандартное. **О** — обычное агентство со школьным разделом: в письмо добавлен абзац про девичники, мальчишники, тимбилдинги и туристические поездки.
 
@@ -45,8 +45,6 @@ Hello Svijet putovanja team,
 
 I'm Varvara from Firenze Rafting in Tuscany. I'm writing to propose a partnership between Svijet putovanja and Firenze Rafting on school trips to Tuscany, with ready-made outdoor activities you can add to your spring and autumn itineraries.
 
-For school trips to Italy, both of our bases are easy to fit into a coach itinerary: the Florence base is right in the city centre, and Bagni di Lucca is about an hour from Pisa and Lucca.
-
 For over 15 years we've worked with schools of all ages and with tour operators, from two bases:
 
 - Florence – rafting or kayaking on the Arno under Ponte Vecchio (2 hours), which can be combined with a guided "Hidden Florence" walking tour. From age 6, from €22 per student.
@@ -75,8 +73,6 @@ Best regards,
 Hello StudentLines team,
 
 I'm Varvara from Firenze Rafting in Tuscany. I'm writing to propose a partnership between StudentLines and Firenze Rafting on school trips to Tuscany, with ready-made outdoor activities you can add to your spring and autumn itineraries.
-
-For school trips to Italy with flights to Pisa or Florence, both of our bases are easy to reach: the Florence base is right in the city centre, and Bagni di Lucca is about an hour's drive from Pisa airport.
 
 For over 15 years we've worked with schools of all ages and with tour operators, from two bases:
 
@@ -107,8 +103,6 @@ Hello Student Lines team,
 
 I'm Varvara from Firenze Rafting in Tuscany. I'm writing to propose a partnership between Student Lines and Firenze Rafting on school trips to Tuscany, with ready-made outdoor activities you can add to your spring and autumn itineraries.
 
-For school trips to Italy, both of our bases are easy to fit into a coach itinerary: the Florence base is right in the city centre, and Bagni di Lucca is about an hour from Pisa and Lucca.
-
 For over 15 years we've worked with schools of all ages and with tour operators, from two bases:
 
 - Florence – rafting or kayaking on the Arno under Ponte Vecchio (2 hours), which can be combined with a guided "Hidden Florence" walking tour. From age 6, from €22 per student.
@@ -137,8 +131,6 @@ Best regards,
 Hello Schoolreizen.be team,
 
 I'm Varvara from Firenze Rafting in Tuscany. I'm writing to propose a partnership between Schoolreizen.be and Firenze Rafting on school trips to Tuscany, with ready-made outdoor activities you can add to your spring and autumn itineraries.
-
-For schoolreizen to Florence and Tuscany, both of our bases are easy to fit into an itinerary: the Florence base is right in the city centre, and Bagni di Lucca is about an hour's drive from Pisa airport.
 
 For over 15 years we've worked with schools of all ages and with tour operators, from two bases:
 
@@ -169,8 +161,6 @@ Hello JEKA team,
 
 I'm Varvara from Firenze Rafting in Tuscany. I'm writing to propose a partnership between JEKA and Firenze Rafting on school trips to Tuscany, with ready-made outdoor activities you can add to your spring and autumn itineraries.
 
-For schoolreizen to Florence and Tuscany, both of our bases are easy to fit into an itinerary: the Florence base is right in the city centre, and Bagni di Lucca is about an hour's drive from Pisa airport.
-
 For over 15 years we've worked with schools of all ages and with tour operators, from two bases:
 
 - Florence – rafting or kayaking on the Arno under Ponte Vecchio (2 hours), which can be combined with a guided "Hidden Florence" walking tour. From age 6, from €22 per student.
@@ -199,8 +189,6 @@ Best regards,
 Hello Travel Biiz team,
 
 I'm Varvara from Firenze Rafting in Tuscany. I'm writing to propose a partnership between Travel Biiz and Firenze Rafting on school trips to Tuscany, with ready-made outdoor activities you can add to your spring and autumn itineraries.
-
-For school trips to Italy with flights to Pisa or Florence, both of our bases are easy to reach: the Florence base is right in the city centre, and Bagni di Lucca is about an hour's drive from Pisa airport.
 
 For over 15 years we've worked with schools of all ages and with tour operators, from two bases:
 
@@ -231,8 +219,6 @@ Hello Rondo Travel team,
 
 I'm Varvara from Firenze Rafting in Tuscany. I'm writing to propose a partnership between Rondo Travel and Firenze Rafting on school trips to Tuscany, with ready-made outdoor activities you can add to your spring and autumn itineraries.
 
-If your groups fly into Pisa or Florence, both of our bases are easy to reach: the Florence base is right in the city centre, and Bagni di Lucca is about an hour's drive from Pisa airport.
-
 For over 15 years we've worked with schools of all ages and with tour operators, from two bases:
 
 - Florence – rafting or kayaking on the Arno under Ponte Vecchio (2 hours), which can be combined with a guided "Hidden Florence" walking tour. From age 6, from €22 per student.
@@ -261,8 +247,6 @@ Best regards,
 Hello Õpilasreisid team,
 
 I'm Varvara from Firenze Rafting in Tuscany. I'm writing to propose a partnership between Õpilasreisid and Firenze Rafting on school trips to Tuscany, with ready-made outdoor activities you can add to your spring and autumn itineraries.
-
-For school trips to Italy with flights to Pisa or Florence, both of our bases are easy to reach: the Florence base is right in the city centre, and Bagni di Lucca is about an hour's drive from Pisa airport.
 
 For over 15 years we've worked with schools of all ages and with tour operators, from two bases:
 
@@ -293,8 +277,6 @@ Hello PLV Escolas team,
 
 I'm Varvara from Firenze Rafting in Tuscany. I'm writing to propose a partnership between PLV Escolas and Firenze Rafting on school trips to Tuscany, with ready-made outdoor activities you can add to your spring and autumn itineraries.
 
-For school trips to Italy with flights to Pisa or Florence, both of our bases are easy to reach: the Florence base is right in the city centre, and Bagni di Lucca is about an hour's drive from Pisa airport.
-
 For over 15 years we've worked with schools of all ages and with tour operators, from two bases:
 
 - Florence – rafting or kayaking on the Arno under Ponte Vecchio (2 hours), which can be combined with a guided "Hidden Florence" walking tour. From age 6, from €22 per student.
@@ -323,8 +305,6 @@ Best regards,
 Hello 700.lt team,
 
 I'm Varvara from Firenze Rafting in Tuscany. I'm writing to propose a partnership between 700.lt and Firenze Rafting on school trips to Tuscany, with ready-made outdoor activities you can add to your spring and autumn itineraries.
-
-For school trips to Italy with flights to Pisa or Florence, both of our bases are easy to reach: the Florence base is right in the city centre, and Bagni di Lucca is about an hour's drive from Pisa airport.
 
 For over 15 years we've worked with schools of all ages and with tour operators, from two bases:
 
@@ -357,8 +337,6 @@ Hello MBC Tour team,
 
 I'm Varvara from Firenze Rafting in Tuscany. I'm writing to propose a partnership between MBC Tour and Firenze Rafting on school trips to Tuscany, with ready-made outdoor activities you can add to your spring and autumn itineraries.
 
-For school trips to Italy with flights to Pisa or Florence, both of our bases are easy to reach: the Florence base is right in the city centre, and Bagni di Lucca is about an hour's drive from Pisa airport.
-
 For over 15 years we've worked with schools of all ages and with tour operators, from two bases:
 
 - Florence – rafting or kayaking on the Arno under Ponte Vecchio (2 hours), which can be combined with a guided "Hidden Florence" walking tour. From age 6, from €22 per student.
@@ -389,8 +367,6 @@ Best regards,
 Hello Elena Travel team,
 
 I'm Varvara from Firenze Rafting in Tuscany. I'm writing to propose a partnership between Elena Travel and Firenze Rafting on school trips to Tuscany, with ready-made outdoor activities you can add to your spring and autumn itineraries.
-
-For school trips to Italy with flights to Pisa or Florence, both of our bases are easy to reach: the Florence base is right in the city centre, and Bagni di Lucca is about an hour's drive from Pisa airport.
 
 For over 15 years we've worked with schools of all ages and with tour operators, from two bases:
 
@@ -423,8 +399,6 @@ Hello e-reisid team,
 
 I'm Varvara from Firenze Rafting in Tuscany. I'm writing to propose a partnership between e-reisid and Firenze Rafting on school trips to Tuscany, with ready-made outdoor activities you can add to your spring and autumn itineraries.
 
-For school trips to Italy with flights to Pisa or Florence, both of our bases are easy to reach: the Florence base is right in the city centre, and Bagni di Lucca is about an hour's drive from Pisa airport.
-
 For over 15 years we've worked with schools of all ages and with tour operators, from two bases:
 
 - Florence – rafting or kayaking on the Arno under Ponte Vecchio (2 hours), which can be combined with a guided "Hidden Florence" walking tour. From age 6, from €22 per student.
@@ -455,8 +429,6 @@ Best regards,
 Hello Nordland Travel team,
 
 I'm Varvara from Firenze Rafting in Tuscany. I'm writing to propose a partnership between Nordland Travel and Firenze Rafting on school trips to Tuscany, with ready-made outdoor activities you can add to your spring and autumn itineraries.
-
-For school trips to Italy with flights to Pisa or Florence, both of our bases are easy to reach: the Florence base is right in the city centre, and Bagni di Lucca is about an hour's drive from Pisa airport.
 
 For over 15 years we've worked with schools of all ages and with tour operators, from two bases:
 
@@ -489,8 +461,6 @@ Hello Visitour team,
 
 I'm Varvara from Firenze Rafting in Tuscany. I'm writing to propose a partnership between Visitour and Firenze Rafting on school trips to Tuscany, with ready-made outdoor activities you can add to your spring and autumn itineraries.
 
-For school trips to Italy, both of our bases are easy to fit into a coach itinerary: the Florence base is right in the city centre, and Bagni di Lucca is about an hour from Pisa and Lucca.
-
 For over 15 years we've worked with schools of all ages and with tour operators, from two bases:
 
 - Florence – rafting or kayaking on the Arno under Ponte Vecchio (2 hours), which can be combined with a guided "Hidden Florence" walking tour. From age 6, from €22 per student.
@@ -521,8 +491,6 @@ Best regards,
 Hello Elit-M Travel team,
 
 I'm Varvara from Firenze Rafting in Tuscany. I'm writing to propose a partnership between Elit-M Travel and Firenze Rafting on school trips to Tuscany, with ready-made outdoor activities you can add to your spring and autumn itineraries.
-
-For school trips to Italy, both of our bases are easy to fit into a coach itinerary: the Florence base is right in the city centre, and Bagni di Lucca is about an hour from Pisa and Lucca.
 
 For over 15 years we've worked with schools of all ages and with tour operators, from two bases:
 
@@ -555,8 +523,6 @@ Hello Go2 Travelling team,
 
 I'm Varvara from Firenze Rafting in Tuscany. I'm writing to propose a partnership between Go2 Travelling and Firenze Rafting on school trips to Tuscany, with ready-made outdoor activities you can add to your spring and autumn itineraries.
 
-For school trips to Italy, both of our bases are easy to fit into a coach itinerary: the Florence base is right in the city centre, and Bagni di Lucca is about an hour from Pisa and Lucca.
-
 For over 15 years we've worked with schools of all ages and with tour operators, from two bases:
 
 - Florence – rafting or kayaking on the Arno under Ponte Vecchio (2 hours), which can be combined with a guided "Hidden Florence" walking tour. From age 6, from €22 per student.
@@ -587,8 +553,6 @@ Best regards,
 Hello Brod Tours team,
 
 I'm Varvara from Firenze Rafting in Tuscany. I'm writing to propose a partnership between Brod Tours and Firenze Rafting on school trips to Tuscany, with ready-made outdoor activities you can add to your spring and autumn itineraries.
-
-For school trips to Italy, both of our bases are easy to fit into a coach itinerary: the Florence base is right in the city centre, and Bagni di Lucca is about an hour from Pisa and Lucca.
 
 For over 15 years we've worked with schools of all ages and with tour operators, from two bases:
 
@@ -621,8 +585,6 @@ Hello Gtour Međugorje team,
 
 I'm Varvara from Firenze Rafting in Tuscany. I'm writing to propose a partnership between Gtour Međugorje and Firenze Rafting on school trips to Tuscany, with ready-made outdoor activities you can add to your spring and autumn itineraries.
 
-For school trips to Italy, both of our bases are easy to fit into a coach itinerary: the Florence base is right in the city centre, and Bagni di Lucca is about an hour from Pisa and Lucca.
-
 For over 15 years we've worked with schools of all ages and with tour operators, from two bases:
 
 - Florence – rafting or kayaking on the Arno under Ponte Vecchio (2 hours), which can be combined with a guided "Hidden Florence" walking tour. From age 6, from €22 per student.
@@ -653,8 +615,6 @@ Best regards,
 Hello Dimidis Tours team,
 
 I'm Varvara from Firenze Rafting in Tuscany. I'm writing to propose a partnership between Dimidis Tours and Firenze Rafting on school trips to Tuscany, with ready-made outdoor activities you can add to your spring and autumn itineraries.
-
-For school trips to Italy by ferry and coach, both of our bases are easy to fit into the itinerary: the Florence base is right in the city centre, and Bagni di Lucca is about an hour from Pisa and Lucca.
 
 For over 15 years we've worked with schools of all ages and with tour operators, from two bases:
 
@@ -687,8 +647,6 @@ Hello IOLE Travel team,
 
 I'm Varvara from Firenze Rafting in Tuscany. I'm writing to propose a partnership between IOLE Travel and Firenze Rafting on school trips to Tuscany, with ready-made outdoor activities you can add to your spring and autumn itineraries.
 
-For school trips to Italy by ferry and coach, both of our bases are easy to fit into the itinerary: the Florence base is right in the city centre, and Bagni di Lucca is about an hour from Pisa and Lucca.
-
 For over 15 years we've worked with schools of all ages and with tour operators, from two bases:
 
 - Florence – rafting or kayaking on the Arno under Ponte Vecchio (2 hours), which can be combined with a guided "Hidden Florence" walking tour. From age 6, from €22 per student.
@@ -719,8 +677,6 @@ Best regards,
 Hello Cosmoplan team,
 
 I'm Varvara from Firenze Rafting in Tuscany. I'm writing to propose a partnership between Cosmoplan and Firenze Rafting on school trips to Tuscany, with ready-made outdoor activities you can add to your spring and autumn itineraries.
-
-For school trips to Italy by ferry and coach, both of our bases are easy to fit into the itinerary: the Florence base is right in the city centre, and Bagni di Lucca is about an hour from Pisa and Lucca.
 
 For over 15 years we've worked with schools of all ages and with tour operators, from two bases:
 
@@ -753,8 +709,6 @@ Hello Armonia Travel team,
 
 I'm Varvara from Firenze Rafting in Tuscany. I'm writing to propose a partnership between Armonia Travel and Firenze Rafting on school trips to Tuscany, with ready-made outdoor activities you can add to your spring and autumn itineraries.
 
-For school trips to Italy by ferry and coach, both of our bases are easy to fit into the itinerary: the Florence base is right in the city centre, and Bagni di Lucca is about an hour from Pisa and Lucca.
-
 For over 15 years we've worked with schools of all ages and with tour operators, from two bases:
 
 - Florence – rafting or kayaking on the Arno under Ponte Vecchio (2 hours), which can be combined with a guided "Hidden Florence" walking tour. From age 6, from €22 per student.
@@ -785,8 +739,6 @@ Best regards,
 Hello GREFIS Travel team,
 
 I'm Varvara from Firenze Rafting in Tuscany. I'm writing to propose a partnership between GREFIS Travel and Firenze Rafting on school trips to Tuscany, with ready-made outdoor activities you can add to your spring and autumn itineraries.
-
-For school trips to Italy by ferry and coach, both of our bases are easy to fit into the itinerary: the Florence base is right in the city centre, and Bagni di Lucca is about an hour from Pisa and Lucca.
 
 For over 15 years we've worked with schools of all ages and with tour operators, from two bases:
 
@@ -819,8 +771,6 @@ Hello Trogadas Travel team,
 
 I'm Varvara from Firenze Rafting in Tuscany. I'm writing to propose a partnership between Trogadas Travel and Firenze Rafting on school trips to Tuscany, with ready-made outdoor activities you can add to your spring and autumn itineraries.
 
-For school trips to Italy by ferry and coach, both of our bases are easy to fit into the itinerary: the Florence base is right in the city centre, and Bagni di Lucca is about an hour from Pisa and Lucca.
-
 For over 15 years we've worked with schools of all ages and with tour operators, from two bases:
 
 - Florence – rafting or kayaking on the Arno under Ponte Vecchio (2 hours), which can be combined with a guided "Hidden Florence" walking tour. From age 6, from €22 per student.
@@ -852,8 +802,6 @@ Hello TdM Travel team,
 
 I'm Varvara from Firenze Rafting in Tuscany. I'm writing to propose a partnership between TdM Travel and Firenze Rafting on school trips to Tuscany, with ready-made outdoor activities you can add to your spring and autumn itineraries.
 
-For school trips to Italy, both of our bases are easy to fit into a coach itinerary: the Florence base is right in the city centre, and Bagni di Lucca is about an hour from Pisa and Lucca.
-
 For over 15 years we've worked with schools of all ages and with tour operators, from two bases:
 
 - Florence – rafting or kayaking on the Arno under Ponte Vecchio (2 hours), which can be combined with a guided "Hidden Florence" walking tour. From age 6, from €22 per student.
@@ -884,8 +832,6 @@ Best regards,
 Hello Kymenmatkat team,
 
 I'm Varvara from Firenze Rafting in Tuscany. I'm writing to propose a partnership between Kymenmatkat and Firenze Rafting on school trips to Tuscany, with ready-made outdoor activities you can add to your spring and autumn itineraries.
-
-For school trips to Italy with flights to Pisa or Florence, both of our bases are easy to reach: the Florence base is right in the city centre, and Bagni di Lucca is about an hour's drive from Pisa airport.
 
 For over 15 years we've worked with schools of all ages and with tour operators, from two bases:
 
