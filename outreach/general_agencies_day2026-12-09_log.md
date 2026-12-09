@@ -28,3 +28,15 @@
 | 2 | 10:16 | Jason Edwards Travel | hello@jasonedwardstravel.co.uk | EN |
 | 2 | 10:16 | Italy Vacation Specialists | team@italyvacationspecialists.com | EN |
 | 2 | 10:16 | Tour Italy Now | info@touritalynow.com | EN |
+| 3 | 11:08 | Select Italy | ask@selectitaly.com | EN |
+| 3 | 11:08 | VacationsItaly | italy@vacationsitaly.com | EN |
+| 3 | 11:08 | Italian Exclusive Vacations | info@exploreitaly.net | EN |
+| 3 | 11:08 | Florence with Locals | contact@florencewithlocals.com | EN |
+| 3 | 11:08 | Through Eternity | reservations@througheternity.com | EN |
+| 3 | 11:08 | The Roman Guy | info@theromanguy.com | EN |
+| 3 | 11:08 | Bayerisches Pilgerbüro | info@pilgerreisen.de | EN |
+| 3 | 11:08 | Italian Delights Tours | info@italiandelights.com.au | EN |
+| 3 | 11:08 | Destinazione Italia | info@destinazioneitalia.it | EN |
+| 3 | 11:08 | Tuscany Travel And Tour | info@tuscanytravelandtour.com | IT |
+| 3 | 11:08 | Gadis Tourist Service | info@gadis.it | IT |
+| 3 | 11:08 | Caf Tour & Travel | sales@caftours.com | IT |
