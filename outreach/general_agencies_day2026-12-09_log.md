@@ -40,3 +40,15 @@
 | 3 | 11:08 | Tuscany Travel And Tour | info@tuscanytravelandtour.com | IT |
 | 3 | 11:08 | Gadis Tourist Service | info@gadis.it | IT |
 | 3 | 11:08 | Caf Tour & Travel | sales@caftours.com | IT |
+| 4 | 12:00 | Guided Florence Tours | info@guidedflorencetours.com | IT |
+| 4 | 12:00 | Florence and Global Tours | info@florenceandglobaltours.com | IT |
+| 4 | 12:00 | Made in Tour | info@viaggimadeintour.it | IT |
+| 4 | 12:00 | Tuscan Secret Experience | info@tuscansecretexperience.it | IT |
+| 4 | 12:00 | Toscana Incoming | booking@toscanaincoming.com | IT |
+| 4 | 12:00 | E20 Toscani | booking@e20online.it | IT |
+| 4 | 12:00 | Artemisia Viaggi | info@artemisiaviaggi.it | IT |
+| 4 | 12:00 | compact tours | service@compact-tours.com | EN |
+| 4 | 12:00 | ECC-Studienreisen | info@ecc-studienreisen.de | EN |
+| 4 | 12:00 | Elan Touristik | info@elan-touristik.de | EN |
+| 4 | 12:00 | Riis Rejser | riis@riisrejser.dk | EN |
+| 4 | 12:00 | Original Travel | ask@originaltravel.co.uk | EN |
