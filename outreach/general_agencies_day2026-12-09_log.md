@@ -148,3 +148,10 @@
 | 12 | 15:34 | Graf's Reisen | info@anton-graf.de | EN |
 | 12 | 15:34 | Berr Reisen | info@berr-reisen.de | EN |
 | 12 | 15:34 | Neukam-Reba | info@neukam-reba.de | EN |
+| 13 | 16:06 | Reisebüro Fredrich | info@fredrich.de | EN |
+| 13 | 16:06 | Reisering Hamburg | info@reisering-hamburg.de | EN |
+| 13 | 16:06 | Neubauer Reisen | info@neubauer-reisen.de | EN |
+| 13 | 16:06 | Studiosus Reisen | info@studiosus.com | EN |
+| 13 | 16:06 | Kneissl Touristik | zentrale@kneissltouristik.at | EN |
+| 13 | 16:06 | Gebeco | kontakt@gebeco.de | EN |
+| 13 | 16:06 | Lernidee Erlebnisreisen | team@lernidee.de | EN |
