@@ -52,3 +52,15 @@
 | 4 | 12:00 | Elan Touristik | info@elan-touristik.de | EN |
 | 4 | 12:00 | Riis Rejser | riis@riisrejser.dk | EN |
 | 4 | 12:00 | Original Travel | ask@originaltravel.co.uk | EN |
+| 5 | 12:44 | Inspiring Travel | info@inspiringtravel.co.uk | EN |
+| 5 | 12:44 | Expressions Holidays | info@expressionsholidays.co.uk | EN |
+| 5 | 12:44 | Designer Travel | shop@designertravel.co.uk | EN |
+| 5 | 12:44 | The Ultimate Travel Company | enquiry@theultimatetravelcompany.co.uk | EN |
+| 5 | 12:44 | Arianna & Friends | info@ariannandfriends.com | IT |
+| 5 | 12:44 | Tuscany Tours (tuscanytours.net) | info@tuscanytours.net | IT |
+| 5 | 12:44 | Tuscany On Wheels | info@tuscanyonwheels.com | IT |
+| 5 | 12:44 | Chianti Live | booking@chiantilive.it | IT |
+| 5 | 12:44 | Chianti Wine Tour | info@chiantiwinetour.com | IT |
+| 5 | 12:44 | Toscana Mare | info@toscana-mare.de | EN |
+| 5 | 12:44 | Idea Toscana | info@ideatoscana.de | EN |
+| 5 | 12:44 | Toscana Tours | info@toscana-tours.de | EN |
