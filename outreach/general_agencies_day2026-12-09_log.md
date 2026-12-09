@@ -64,3 +64,15 @@
 | 5 | 12:44 | Toscana Mare | info@toscana-mare.de | EN |
 | 5 | 12:44 | Idea Toscana | info@ideatoscana.de | EN |
 | 5 | 12:44 | Toscana Tours | info@toscana-tours.de | EN |
+| 6 | 13:22 | Tritt – Case in Italia | toskana@tritt-toskana.de | EN |
+| 6 | 13:22 | TOLY Small Group Tours | info@tolytours.ca | EN |
+| 6 | 13:22 | Untold Italy Tours | info@untolditalytours.com | EN |
+| 6 | 13:22 | Celtic Trails Walking Holidays | walk@celtic-trails.com | EN |
+| 6 | 13:22 | Liberty International | italy@liberty-int.com | EN |
+| 6 | 13:22 | DERTOUR Destination Services Italy | groups@derrom.it | EN |
+| 6 | 13:22 | Globetrotter | info@globetrotter.se | EN |
+| 6 | 13:22 | Inspiration Event & Resor | info@inspirationsresor.se | EN |
+| 6 | 13:22 | Travel Beyond | info@travelbeyond.se | EN |
+| 6 | 13:22 | Scandorama | info@scandorama.se | EN |
+| 6 | 13:22 | Love IT DMC | info@loveit-dmc.com | IT |
+| 6 | 13:22 | Unico DMC | info@dmcprofessionals.com | IT |
