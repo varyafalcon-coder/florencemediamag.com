@@ -16,3 +16,15 @@
 | 1 | 09:55 | BIKETEAM Radreisen | info@biketeam-radreisen.de | EN |
 | 1 | 09:55 | NKG Reisen | reisen@nkg.at | EN |
 | 1 | 09:55 | Pust Rejser | info@pustrejser.dk | EN |
+| 2 | 10:16 | Die Weltenbummler | info@weltenbummler.com | EN |
+| 2 | 10:16 | Otto Reisen | anmeldung@ottobus.at | EN |
+| 2 | 10:16 | Twerenbold Reisen | info@twerenbold.ch | EN |
+| 2 | 10:16 | Ott Reisen | info@ott-reisen.ch | EN |
+| 2 | 10:16 | Bak Reizen | info@bakreizen.nl | EN |
+| 2 | 10:16 | Paulusma Reizen | info@paulusma.nl | EN |
+| 2 | 10:16 | Wielerbus | info@wielerbus.nl | EN |
+| 2 | 10:16 | ECKTIV | reserveringen@ecktiv.nl | EN |
+| 2 | 10:16 | David Ogden Holidays | reservations@davidogdenholidays.co.uk | EN |
+| 2 | 10:16 | Jason Edwards Travel | hello@jasonedwardstravel.co.uk | EN |
+| 2 | 10:16 | Italy Vacation Specialists | team@italyvacationspecialists.com | EN |
+| 2 | 10:16 | Tour Italy Now | info@touritalynow.com | EN |
