@@ -88,3 +88,15 @@
 | 7 | 13:55 | Christophorus Reisen | office@christophorus.at | EN |
 | 7 | 13:55 | Blaguss Reisen | bus@blaguss.com | EN |
 | 7 | 13:55 | Dr. Richard | bus@richard.at | EN |
+| 8 | 14:28 | Toonen Reizen | touringcar@toonenreizen.nl | EN |
+| 8 | 14:28 | De Jong Intra Vakanties | informatie@dejongintra.nl | EN |
+| 8 | 14:28 | Skan Rejser | info@skanrejser.dk | EN |
+| 8 | 14:28 | Sundspärlans Buss | info@sundsparlansbuss.se | EN |
+| 8 | 14:28 | Rolfs Grupp & Konferens | grupp@rolfsbuss.se | EN |
+| 8 | 14:28 | IKARUS Reisen | info@ikarus-reisen.de | EN |
+| 8 | 14:28 | Hafermann Reisen | info@hafermannreisen.de | EN |
+| 8 | 14:28 | Glenton Holidays | enquiries@glentonholidays.com | EN |
+| 8 | 14:28 | Palmer Holidays | enquiries@palmerholidays.com | EN |
+| 8 | 14:28 | Florence Attaché | info@florenceattache.com | IT |
+| 8 | 14:28 | Sardatur Holidays | info@sardatur-holidays.co.uk | EN |
+| 8 | 14:28 | Ciao Italy Tours | info@ciaoitalytours.com | EN |
