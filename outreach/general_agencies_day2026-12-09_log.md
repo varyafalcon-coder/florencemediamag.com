@@ -136,3 +136,15 @@
 | 11 | 15:02 | Topflight | groups@topflight.ie | EN |
 | 11 | 15:02 | Voyages Deliège | info@voyagesdeliege.com | EN |
 | 11 | 15:02 | HelvéCie | info@helvecie.ch | EN |
+| 12 | 15:34 | Salaün Holidays | service.commercial@salaun-holidays.com | EN |
+| 12 | 15:34 | Travel's Easy | info@travels-easy.dk | EN |
+| 12 | 15:34 | ACS Reisen | info@acs-travel.ch | EN |
+| 12 | 15:34 | Atlas Reisen | gruppen@atlas-reisen.ch | EN |
+| 12 | 15:34 | Martin Randall Travel | info@martinrandall.co.uk | EN |
+| 12 | 15:34 | IBS Busreisen | info@ibs-busreisen.de | EN |
+| 12 | 15:34 | Weilke Touristik | touristik@weilke.de | EN |
+| 12 | 15:34 | Bröskamp Busreisen | info@broeskamp-online.de | EN |
+| 12 | 15:34 | IDEAL Reisen | info@idealreisen.de | EN |
+| 12 | 15:34 | Graf's Reisen | info@anton-graf.de | EN |
+| 12 | 15:34 | Berr Reisen | info@berr-reisen.de | EN |
+| 12 | 15:34 | Neukam-Reba | info@neukam-reba.de | EN |
