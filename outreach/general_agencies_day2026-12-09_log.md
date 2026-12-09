@@ -100,3 +100,15 @@
 | 8 | 14:28 | Florence Attaché | info@florenceattache.com | IT |
 | 8 | 14:28 | Sardatur Holidays | info@sardatur-holidays.co.uk | EN |
 | 8 | 14:28 | Ciao Italy Tours | info@ciaoitalytours.com | EN |
+| 9 | 14:56 | Grifo Viaggi | incoming@grifoviaggi.it | IT |
+| 9 | 14:56 | Caravantours | adulti@caravantours.it | IT |
+| 9 | 14:56 | Eventuscany | info@eventuscany.it | IT |
+| 9 | 14:56 | Caspin Journeys | inquiries@caspin.com | EN |
+| 9 | 14:56 | Essenza Escapes | inspire@essenzaescapes.com | EN |
+| 9 | 14:56 | Fischer Touristik | office@fischer-reisen.at | EN |
+| 9 | 14:56 | THV Reisen | office@thv-reisen.at | EN |
+| 9 | 14:56 | Marti Reisen | marti@marti.ch | EN |
+| 9 | 14:56 | Gössi Carreisen | info@goessi-carreisen.ch | EN |
+| 9 | 14:56 | Car-Tours | info@car-tours.ch | EN |
+| 9 | 14:56 | Carreisen Ostschweiz | info@carreisen-ostschweiz.ch | EN |
+| 9 | 14:56 | Straubhaar Carreisen | car@gafner.swiss | EN |
