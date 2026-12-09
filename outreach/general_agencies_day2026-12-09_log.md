@@ -124,3 +124,15 @@
 | 10 | 14:30 | ATG Oxford | trip-enquiry@atg-oxford.com | EN |
 | 10 | 14:30 | Story Travel | post@storytravel.no | EN |
 | 10 | 14:30 | Reiseteam | post@reiseteam.no | EN |
+| 11 | 15:02 | Oliven Reiser | info@olivenreiser.no | EN |
+| 11 | 15:02 | Mandala Travel | info@mandalatravel.fi | EN |
+| 11 | 15:02 | Olympia Kaukomatkatoimisto | olympia@olympia.fi | EN |
+| 11 | 15:02 | Albatros Travel Finland | info@albatros.fi | EN |
+| 11 | 15:02 | Liikuntamatkat | info@liikuntamatkat.fi | EN |
+| 11 | 15:02 | Adrian Matkat | booking@adrian.fi | EN |
+| 11 | 15:02 | jomotours | info@jomotours.de | EN |
+| 11 | 15:02 | Euro Moselle Loisirs | resareves@euromoselleloisirs.fr | EN |
+| 11 | 15:02 | Ictus Voyages | contact@ictusvoyages.com | EN |
+| 11 | 15:02 | Topflight | groups@topflight.ie | EN |
+| 11 | 15:02 | Voyages Deliège | info@voyagesdeliege.com | EN |
+| 11 | 15:02 | HelvéCie | info@helvecie.ch | EN |
