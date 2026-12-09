@@ -112,3 +112,15 @@
 | 9 | 14:56 | Car-Tours | info@car-tours.ch | EN |
 | 9 | 14:56 | Carreisen Ostschweiz | info@carreisen-ostschweiz.ch | EN |
 | 9 | 14:56 | Straubhaar Carreisen | car@gafner.swiss | EN |
+| 10 | 14:30 | Enotria Travel | info@enotria.nl | EN |
+| 10 | 14:30 | Minerva Reizen | info@minervareizen.nl | EN |
+| 10 | 14:30 | SKR Reisen | info@skr.de | EN |
+| 10 | 14:30 | Biblische Reisen | info@biblische-reisen.de | EN |
+| 10 | 14:30 | Windrose Finest Travel | kontakt@windrose.de | EN |
+| 10 | 14:30 | Italy Charme | info@italycharme.com | EN |
+| 10 | 14:30 | Allure of Tuscany | info@allureoftuscany.com | IT |
+| 10 | 14:30 | Launer Reisen | info@launer-reisen.de | EN |
+| 10 | 14:30 | Terralto | info@terralto.it | IT |
+| 10 | 14:30 | ATG Oxford | trip-enquiry@atg-oxford.com | EN |
+| 10 | 14:30 | Story Travel | post@storytravel.no | EN |
+| 10 | 14:30 | Reiseteam | post@reiseteam.no | EN |
